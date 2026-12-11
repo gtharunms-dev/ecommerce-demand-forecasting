@@ -1,0 +1,7 @@
+hypothesis,comparison,loss,DM,DM_p,Wilcoxon_p,DM_p_Holm,Wilcoxon_p_Holm,supported
+H1,ARIMAX vs ARIMA,absolute,-1.355,0.1913,0.8124,0.3826,1.0,False
+H2,RF-2 vs ARIMAX,absolute,0.6573,0.5188,0.8124,0.5188,1.0,False
+H3,RF-MD vs RF-2,absolute,-3.3068,0.0037,0.0064,0.0111,0.0192,False
+H1,ARIMAX vs ARIMA,squared,-1.3894,0.1808,0.8124,0.3616,1.0,False
+H2,RF-2 vs ARIMAX,squared,1.2255,0.2354,0.8124,0.3616,1.0,False
+H3,RF-MD vs RF-2,squared,-2.6451,0.016,0.0064,0.0479,0.0192,False
